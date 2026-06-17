@@ -1,0 +1,9 @@
+# CSI framework dependencies.
+# Minimum versions verified to reproduce the published analysis.
+# The framework uses only widely available scientific Python packages.
+pandas>=1.5
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.6
+# Development / testing only:
+pytest>=7.0
