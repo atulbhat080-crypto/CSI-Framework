@@ -125,7 +125,7 @@ See **USER_GUIDE.md** for a fuller walk-through.
 If you use this framework, please cite both the software and the manuscript:
 
 > Bhat, A. (2026). *Chemotype Similarity Index (CSI) framework* (v1.0.0)
-> [Software]. Zenodo. DOI: [to be added on deposit].
+> [Software]. Zenodo. DOI:  https://doi.org/10.5281/zenodo.20725211.
 >
 > Bhat, A. and Sherry, A. (2026). *Convergent anti-MRSA potency across
 > compositionally distinct essential oils: a chemotype similarity index for
